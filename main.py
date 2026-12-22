@@ -1,22 +1,30 @@
 #!/usr/bin/env python3
 """As Requested.
 
-A mosquito at 3:12 a.m. in the lampshade bites the toe left outside the blanket, as requested. This program writes that line to
-entry.txt and prints it. No network, no randomness,
-no secrets.
+The mosquito that found its target at 3:12 a.m.,
+waiting inside the lampshade, bites the one toe left
+outside the blanket -- as requested. This program
+writes that line to entry.txt and prints it.
+No network, no randomness, no secrets.
 """
 
 import os
 
-# Why this line: Names time, room place, and body part as required.
-# Toe outside the blanket is a universal picture. 90 characters, inside the 100-character gate.
+# Why this line: the brief demands three named details
+# -- the time, the place in the room, and where on the
+# body it bit -- so 3:12 a.m., the lampshade, and the
+# toe all appear before the turn. A toe outside the
+# blanket is a picture every sleeper recognizes.
 # Revision pass: re-read against the other finalists
-# from the twelve candidates; this one keeps the most
-# concrete picture and the hardest last-clause turn,
-# so the wording stays as drafted.
+# (the ankle itch, the guarded heel); "as requested"
+# is the hardest last clause, so this one stays.
+# Second pass after checks: wording kept at ninety
+# characters, inside the hundred-character gate, with
+# the mosquito speaking like room service that
+# nobody remembers ordering.
 ENTRY = (
-    '3:12 a.m., inside the lampshade: I bit the '
-    'toe you left outside the blanket, as requested.'
+    "3:12 a.m., inside the lampshade: I bit the "
+    "toe you left outside the blanket, as requested."
 )
 
 
